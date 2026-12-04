@@ -1,8 +1,7 @@
 """Sistema integrado de control industrial y consulta segura de hardware.
 
 Consolida los módulos de control (Tarea 2) y los diccionarios de registros
-de sensores/instrumentos (Tarea 3) del Grupo 38 (curso 202037696),
-normalizados bajo el estándar de estilo PEP 8.
+de sensores, instrumentos (Tarea 3) normalizados bajo el estándar de estilo PEP 8.
 """
 
 import time
